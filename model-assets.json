@@ -45,13 +45,13 @@
     "path": "models/harbor/osama_bin_laden.ucas",
     "url": "https://raw.githubusercontent.com/wfewfwefewfwefewfwefwe/preazy-downloads/main/models/harbor/osama_bin_laden.ucas",
     "bytes": 17303429,
-    "sha256": "b66e0f20acf8bc09c5bed48b41c03871b7b0668577848323bb31061c875e60b8"
+    "sha256": "481203e53898f640be03e9ad791f7b5d660715ddd7b69f95db9ce16c52d992aa"
   },
   {
     "path": "models/harbor/osama_bin_laden.utoc",
     "url": "https://raw.githubusercontent.com/wfewfwefewfwefewfwefwe/preazy-downloads/main/models/harbor/osama_bin_laden.utoc",
     "bytes": 4064,
-    "sha256": "55f6ec40605e75edf87cbe3b064dd0c67cff74466d2d52e809fa53f5436da3d0"
+    "sha256": "c5f3a5c8c7e85dd50b443dbc49c0f660a7c75af0c8be2bb5c8f47dc617199a78"
   },
   {
     "path": "models/jett/gwen_stacy.pak",
@@ -220,6 +220,12 @@
     "url": "https://raw.githubusercontent.com/wfewfwefewfwefewfwefwe/preazy-downloads/main/model-images/Mr_Teeth.png",
     "bytes": 264572,
     "sha256": "94610228b93118272aaf3acbac7c82f03e83075b138d9422578a1c7a5fc24df5"
+  },
+  {
+    "path": "model-images/Osama_Bin_Ladin.png",
+    "url": "https://raw.githubusercontent.com/wfewfwefewfwefewfwefwe/preazy-downloads/main/model-images/Osama_Bin_Ladin.png",
+    "bytes": 5789572,
+    "sha256": "e98f6cb8d631d0660350842fffe718e0b9bbcc3a08ba087fa736f0e34e51cd1e"
   },
   {
     "path": "model-images/Soul_Sucker.png",
